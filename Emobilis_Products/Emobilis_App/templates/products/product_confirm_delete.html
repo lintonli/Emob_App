@@ -37,7 +37,6 @@
                         </p>
                     </div>
 
-                    <!-- Product Preview -->
                     <div class="row">
                         <div class="col-md-4">
                             {% if product.image %}
@@ -64,7 +63,6 @@
                         </div>
                     </div>
 
-                    <!-- Confirmation Form -->
                     <form method="post" class="mt-4">
                         {% csrf_token %}
                         <div class="d-flex justify-content-between">
@@ -81,7 +79,6 @@
         </div>
     </div>
 
-    <!-- Additional Information -->
     <div class="row justify-content-center mt-4">
         <div class="col-md-8">
             <div class="card border-warning">
@@ -104,7 +101,6 @@
 
 {% block extra_js %}
 <script>
-    // Add confirmation dialog
     document.addEventListener('DOMContentLoaded', function() {
         const deleteForm = document.querySelector('form[method="post"]');
         const deleteButton = deleteForm.querySelector('button[type="submit"]');

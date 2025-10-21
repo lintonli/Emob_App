@@ -1,8 +1,6 @@
 from django.db import models
 from django.urls import reverse
 
-# Create your models here.
-
 class Product(models.Model):
     """Product model with id, name, description and image fields"""
     name = models.CharField(max_length=200, help_text="Product name")

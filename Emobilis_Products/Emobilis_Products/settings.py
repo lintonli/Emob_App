@@ -83,7 +83,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'Emobilis_App',
         'USER': 'root',
-        'PASSWORD': '',  # Default XAMPP MySQL password is empty
+        'PASSWORD': '',
         'HOST': '127.0.0.1',
         'PORT': '3306',
         'OPTIONS': {

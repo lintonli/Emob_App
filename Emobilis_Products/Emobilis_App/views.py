@@ -3,14 +3,10 @@ from django.contrib import messages
 from .models import Product
 from .forms import ProductForm
 
-# Create your views here.
-
 def home(request):
-    """Home page view"""
     return render(request, 'index.html')
 
 def product_list(request):
-    """Display all products"""
     products = Product.objects.all()
     context = {
         'products': products,
@@ -19,7 +15,6 @@ def product_list(request):
     return render(request, 'products/product_list.html', context)
 
 def product_detail(request, pk):
-    """Display single product details"""
     product = get_object_or_404(Product, pk=pk)
     context = {
         'product': product,
@@ -28,7 +23,6 @@ def product_detail(request, pk):
     return render(request, 'products/product_detail.html', context)
 
 def product_create(request):
-    """Create a new product"""
     if request.method == 'POST':
         form = ProductForm(request.POST, request.FILES)
         if form.is_valid():
@@ -46,7 +40,6 @@ def product_create(request):
     return render(request, 'products/product_form.html', context)
 
 def product_update(request, pk):
-    """Update an existing product"""
     product = get_object_or_404(Product, pk=pk)
     
     if request.method == 'POST':
@@ -67,7 +60,6 @@ def product_update(request, pk):
     return render(request, 'products/product_form.html', context)
 
 def product_delete(request, pk):
-    """Delete a product"""
     product = get_object_or_404(Product, pk=pk)
     
     if request.method == 'POST':
