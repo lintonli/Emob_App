@@ -1,0 +1,93 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - {{ block.super }}{% endblock %}
+
+{% block page_title %}Welcome to Product Manager{% endblock %}
+
+{% block content %}
+    <div class="row">
+        <div class="col-12 text-center">
+            <div class="jumbotron bg-primary text-white rounded p-5 mb-5">
+                <h1 class="display-4">
+                    <i class="fas fa-box-open"></i>
+                    Product Management System
+                </h1>
+                <p class="lead">Manage your products efficiently with full CRUD operations</p>
+                <hr class="my-4 bg-white">
+                <p>Create, view, update, and delete products with ease. Upload images and manage your inventory.</p>
+                <a class="btn btn-light btn-lg" href="{% url 'product_list' %}" role="button">
+                    <i class="fas fa-arrow-right"></i>
+                    View All Products
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-list fa-3x text-primary mb-3"></i>
+                    <h5 class="card-title">View Products</h5>
+                    <p class="card-text">Browse through all your products in a beautiful grid layout with images and details.</p>
+                    <a href="{% url 'product_list' %}" class="btn btn-primary">View Products</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-plus fa-3x text-success mb-3"></i>
+                    <h5 class="card-title">Add Product</h5>
+                    <p class="card-text">Add new products to your inventory with name, description, and image upload.</p>
+                    <a href="{% url 'product_create' %}" class="btn btn-success">Add Product</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body">
+                    <i class="fas fa-edit fa-3x text-warning mb-3"></i>
+                    <h5 class="card-title">Manage Products</h5>
+                    <p class="card-text">Edit existing products, update information, or remove products you no longer need.</p>
+                    <a href="{% url 'product_list' %}" class="btn btn-warning">Manage Products</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-5">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i class="fas fa-info-circle"></i>
+                        Features
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> Create new products</li>
+                                <li><i class="fas fa-check text-success"></i> View product details</li>
+                                <li><i class="fas fa-check text-success"></i> Update product information</li>
+                                <li><i class="fas fa-check text-success"></i> Delete products</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success"></i> Image upload support</li>
+                                <li><i class="fas fa-check text-success"></i> Responsive design</li>
+                                <li><i class="fas fa-check text-success"></i> MySQL database integration</li>
+                                <li><i class="fas fa-check text-success"></i> Bootstrap UI</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
